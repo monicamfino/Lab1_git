@@ -58,6 +58,16 @@ public class Utente {
 	                ", peso=" + peso +
 	                '}';
 	    }
+	    // Método para calcular IMC
+	    public float calcularIMC() {
+	        return peso / (altura * altura);
+	    }
+
+	    // Método para imprimir IMC
+	    public void imprimirIMC() {
+	        System.out.println("IMC de " + nome + " = " + calcularIMC());
+	    }
+
 	}
 
 
